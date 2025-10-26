@@ -1,0 +1,161 @@
+cassandra-medusa (0.14.0) stable; urgency=medium
+
+  * Release 0.14.0 of Medusa - Backups for Apache Cassandra.
+
+ -- The Last Pickle <oss@thelastpickle.com>  Mon, 05 Dec 2022 05:55:39 +0000
+
+cassandra-medusa (0.13.4) stable; urgency=medium
+
+  * Release 0.13.4 of Medusa - Backups for Apache Cassandra.
+
+ -- The Last Pickle <oss@thelastpickle.com>  Thu, 21 Jul 2022 18:52:42 +0000
+
+cassandra-medusa (0.13.3) stable; urgency=medium
+
+  * Release 0.13.3 of Medusa - Backups for Apache Cassandra.
+
+ -- The Last Pickle <oss@thelastpickle.com>  Tue, 05 Jul 2022 15:05:21 +0000
+
+cassandra-medusa (0.13.2) stable; urgency=medium
+
+  * Release 0.13.2 of Medusa - Backups for Apache Cassandra.
+
+ -- The Last Pickle <oss@thelastpickle.com>  Thu, 23 Jun 2022 12:46:54 +0000
+
+cassandra-medusa (0.13.1) stable; urgency=medium
+
+  * Release 0.13.1 of Medusa - Backups for Apache Cassandra.
+
+ -- The Last Pickle <oss@thelastpickle.com>  Fri, 13 May 2022 14:24:21 +0000
+
+cassandra-medusa (0.13.0) stable; urgency=medium
+
+  * Release 0.13.0 of Medusa - Backups for Apache Cassandra.
+
+ -- The Last Pickle <oss@thelastpickle.com>  Thu, 12 May 2022 09:49:24 +0000
+
+cassandra-medusa (0.12.2) stable; urgency=medium
+
+  * Release 0.12.2 of Medusa - Backups for Apache Cassandra.
+
+ -- The Last Pickle <oss@thelastpickle.com>  Fri, 08 Apr 2022 15:38:19 +0000
+
+cassandra-medusa (0.12.1) stable; urgency=medium
+
+  * Release 0.12.1 of Medusa - Backups for Apache Cassandra.
+
+ -- The Last Pickle <oss@thelastpickle.com>  Wed, 23 Feb 2022 06:36:04 +0000
+
+cassandra-medusa (0.12.0) stable; urgency=medium
+
+  * Release 0.12.0 of Medusa - Backups for Apache Cassandra.
+
+ -- The Last Pickle <oss@thelastpickle.com>  Mon, 14 Feb 2022 09:02:38 +0000
+
+cassandra-medusa (0.11.3) stable; urgency=medium
+
+  * Release 0.11.3 of Medusa - Backups for Apache Cassandra.
+
+ -- The Last Pickle <oss@thelastpickle.com>  Mon, 08 Nov 2021 14:34:56 +0000
+
+cassandra-medusa (0.11.2) stable; urgency=medium
+
+  * Release 0.11.2 of Medusa - Backups for Apache Cassandra.
+
+ -- The Last Pickle <oss@thelastpickle.com>  Fri, 22 Oct 2021 11:41:31 +0000
+
+cassandra-medusa (0.11.1) stable; urgency=medium
+
+  * Release 0.11.1 of Medusa - Backups for Apache Cassandra.
+
+ -- The Last Pickle <oss@thelastpickle.com>  Wed, 01 Sep 2021 12:46:37 +0000
+
+cassandra-medusa (0.11.0) stable; urgency=medium
+
+  * Release 0.11.0 of Medusa - Backups for Apache Cassandra.
+
+ -- The Last Pickle <oss@thelastpickle.com>  Mon, 28 Jun 2021 07:48:34 +0000
+
+cassandra-medusa (0.10.1) stable; urgency=medium
+
+  * Release 0.10.1 of Medusa - Backups for Apache Cassandra.
+
+ -- The Last Pickle <oss@thelastpickle.com>  Tue, 27 Apr 2021 12:40:27 +0000
+
+cassandra-medusa (0.10.0) stable; urgency=medium
+
+  * Release 0.10.0 of Medusa - Backups for Apache Cassandra.
+
+ -- The Last Pickle <oss@thelastpickle.com>  Thu, 08 Apr 2021 09:27:17 +0000
+
+cassandra-medusa (0.9.1) stable; urgency=medium
+
+  * Release 0.9.1 of Medusa - Backups for Apache Cassandra.
+
+ -- The Last Pickle <oss@thelastpickle.com>  Tue, 09 Mar 2021 14:17:39 +0000
+
+cassandra-medusa (0.9.0) stable; urgency=medium
+
+  * Release 0.9.0 of Medusa - Backups for Apache Cassandra.
+
+ -- The Last Pickle <oss@thelastpickle.com>  Wed, 24 Feb 2021 10:23:50 +0000
+
+cassandra-medusa (0.8.1) stable; urgency=medium
+
+  * Release 0.8.1 of Medusa - Backups for Apache Cassandra.
+
+ -- The Last Pickle <oss@thelastpickle.com>  Thu, 07 Jan 2021 14:51:38 +0000
+
+cassandra-medusa (0.8.0) stable; urgency=medium
+
+  * Release 0.8.0 of Medusa - Backups for Apache Cassandra.
+
+ -- The Last Pickle <oss@thelastpickle.com>  Mon, 28 Dec 2020 06:56:31 +0000
+
+cassandra-medusa (0.7.1) stable; urgency=medium
+
+  * Release 0.7.1 of Medusa - Backups for Apache Cassandra.
+
+ -- The Last Pickle <oss@thelastpickle.com>  Thu, 30 Jul 2020 12:49:49 +0000
+
+cassandra-medusa (0.7.0) stable; urgency=medium
+
+  * Release 0.7.0 of Medusa - Backups for Apache Cassandra.
+
+ -- The Last Pickle <oss@thelastpickle.com>  Fri, 03 Jul 2020 08:15:36 +0000
+
+cassandra-medusa (0.6.0) stable; urgency=medium
+
+  * Release 0.6.0 of Medusa - Backups for Apache Cassandra.
+
+ -- The Last Pickle <oss@thelastpickle.com>  Fri, 15 May 2020 13:36:13 +0000
+
+cassandra-medusa (0.5.1) stable; urgency=medium
+
+  * Release 0.5.1 of Medusa - Backups for Apache Cassandra.
+
+ -- The Last Pickle <oss@thelastpickle.com>  Mon, 24 Feb 2020 07:51:39 +0000
+
+cassandra-medusa (0.5.0) stable; urgency=medium
+
+  * Release 0.5.0 of Medusa - Backups for Apache Cassandra.
+
+ -- The Last Pickle <oss@thelastpickle.com>  Mon, 17 Feb 2020 08:10:17 +0000
+
+cassandra-medusa (0.4.1) stable; urgency=medium
+
+  * Release 0.4.1 of Medusa - Backups for Apache Cassandra.
+
+ -- The Last Pickle <oss@thelastpickle.com>  Sun, 19 Jan 2020 16:13:59 +0000
+
+cassandra-medusa (0.4.0) stable; urgency=medium
+
+  * Release 0.4.0 of Medusa - Backups for Apache Cassandra.
+
+ -- The Last Pickle <oss@thelastpickle.com>  Sat, 18 Jan 2020 16:26:54 +0000
+
+cassandra-medusa (0.3) trusty; urgency=medium
+
+  * First packaged release of cassandra-medusa.
+
+ -- Alain Rodriguez <alain@thelastpickle.com>  Tue, 9 Dec 2019 13:00:00 +0000
